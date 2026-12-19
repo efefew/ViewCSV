@@ -1,0 +1,53 @@
+﻿<Window x:Class="ViewCSV.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Просмотрщик CSV" Height="600" Width="950"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Верхняя панель управления -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <Button x:Name="BtnOpen" Content="Открыть CSV..." Width="120" Height="30" Click="BtnOpen_Click" FontWeight="SemiBold"/>
+            
+            <TextBlock Text="Разделитель:" VerticalAlignment="Center" Margin="15,0,5,0"/>
+            <ComboBox x:Name="CmbDelimiter" Width="135" Height="30" VerticalContentAlignment="Center" SelectedIndex="0" SelectionChanged="Settings_Changed">
+                <ComboBoxItem Content="Авто" Tag="auto"/>
+                <ComboBoxItem Content="; (Точка с запятой)" Tag=";"/>
+                <ComboBoxItem Content=", (Запятая)" Tag=","/>
+                <ComboBoxItem Content="Tab (Табуляция)" Tag="&#x0009;"/>
+            </ComboBox>
+
+            <TextBlock Text="Кодировка:" VerticalAlignment="Center" Margin="15,0,5,0"/>
+            <ComboBox x:Name="CmbEncoding" Width="120" Height="30" VerticalContentAlignment="Center" SelectedIndex="0" SelectionChanged="Settings_Changed">
+                <ComboBoxItem Content="UTF-8" Tag="utf-8"/>
+                <ComboBoxItem Content="Windows-1251" Tag="windows-1251"/>
+            </ComboBox>
+
+            <CheckBox x:Name="ChkHasHeader" Content="Первая строка — заголовки" VerticalAlignment="Center" Margin="15,0,0,0" IsChecked="True" Checked="Settings_Changed" Unchecked="Settings_Changed"/>
+        </StackPanel>
+
+        <!-- Таблица данных -->
+        <DataGrid x:Name="CsvDataGrid" Grid.Row="1" 
+                  IsReadOnly="True" 
+                  AutoGenerateColumns="True"
+                  EnableRowVirtualization="True"
+                  EnableColumnVirtualization="True"
+                  VirtualizingPanel.VirtualizationMode="Recycling"
+                  AlternatingRowBackground="#F5F7FA"
+                  GridLinesVisibility="All"
+                  HorizontalGridLinesBrush="#E0E0E0"
+                  VerticalGridLinesBrush="#E0E0E0"/>
+
+        <!-- Строка состояния -->
+        <StatusBar Grid.Row="2" Margin="0,8,0,0" Background="Transparent">
+            <StatusBarItem>
+                <TextBlock x:Name="TxtStatus" Text="Выберите файл для просмотра"/>
+            </StatusBarItem>
+        </StatusBar>
+    </Grid>
+</Window>

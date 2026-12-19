@@ -1,0 +1,14 @@
+F:\Github\ViewCSV\bin\Debug\ViewCSV.exe.config
+F:\Github\ViewCSV\bin\Debug\ViewCSV.exe
+F:\Github\ViewCSV\bin\Debug\ViewCSV.pdb
+F:\Github\ViewCSV\obj\Debug\ViewCSV.csproj.AssemblyReference.cache
+F:\Github\ViewCSV\obj\Debug\MainWindow.baml
+F:\Github\ViewCSV\obj\Debug\MainWindow.g.cs
+F:\Github\ViewCSV\obj\Debug\App.g.cs
+F:\Github\ViewCSV\obj\Debug\ViewCSV_MarkupCompile.cache
+F:\Github\ViewCSV\obj\Debug\ViewCSV.g.resources
+F:\Github\ViewCSV\obj\Debug\ViewCSV.Properties.Resources.resources
+F:\Github\ViewCSV\obj\Debug\ViewCSV.csproj.GenerateResource.cache
+F:\Github\ViewCSV\obj\Debug\ViewCSV.csproj.CoreCompileInputs.cache
+F:\Github\ViewCSV\obj\Debug\ViewCSV.exe
+F:\Github\ViewCSV\obj\Debug\ViewCSV.pdb
